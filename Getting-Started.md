@@ -19,7 +19,7 @@ Once done, open up the Win8To7 Getting Started solution and build for the follow
 - All CPUs
 - 64-bit
 
-The end-result can be found in bin\Release, and bin\x64\Release respectively.
+The end-result can be found in `bin\Release`, and `bin\x64\Release` respectively.
 
 Scroll down for where to place the resulting EXEs.
 
@@ -34,7 +34,7 @@ Once done, open up the Win8To7 Getting Started solution and build for the follow
 - All CPUs
 - 64-bit
 
-The end-result can be found in bin\Release, and bin\x64\Release respectively.
+The end-result can be found in `bin\Release`, and `bin\x64\Release` respectively.
 
 Scroll down for where to place the resulting EXEs.
 
@@ -56,7 +56,7 @@ Removing it entirely is as simple as deleting the `Win8To7 Getting Started` fold
 
 Note that doing this will make you lose out on doing the following:
 
-- Changes to HKEY_CURRENT_USER\Software\Classes (it's ill-advised to make these changes during Setup Mode Phases as it causes some, if not all, users (including newly created users) to be unable to make new Open With associations for some weird reason)
+- Changes to `HKEY_CURRENT_USER\Software\Classes` (it's ill-advised to make these changes during Setup Mode Phases as it causes some, if not all, users (including newly created users) to be unable to make new Open With associations for some weird reason)
 - Linking Sample folders to the user's Libraries-folders in Windows 8.1 and newer
 
 <h2>Reducing the form to a hidden form that runs briefly to do the remaining user changes and then quits</h2>
