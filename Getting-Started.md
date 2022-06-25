@@ -42,7 +42,7 @@ Scroll down for where to place the resulting EXEs.
 
 If you don't want your pack to have a Getting Started window, then you have two options:
 
-1. Remove it entirely (you'll lose out on being able to make remaining user class configurations, and linking Libraries folders, etc. without issues)
+1. Remove it entirely
 2. Reduce the form to a hidden form that runs briefly to do the remaining user changes and then quits
 
 Regardless of what you do, before doing this, go into `Win8To7 Transformation Pack\Win8To7 Transformation Pack\Resources`, open `all_all_all_location.7z` in 7-Zip, and delete `ProgramData\Microsoft\Windows\Start Menu\Programs\Accessories\Welcome Center.lnk` from it.
@@ -53,6 +53,11 @@ Removing it entirely is as simple as deleting the `Win8To7 Getting Started` fold
 
 - `amd64_all_all_location.7z`
 - `i386_all_all_location.7z`
+
+Note that doing this will make you lose out on doing the following:
+
+- Changes to HKEY_CURRENT_USER\Software\Classes (it's ill-advised to make these changes during Setup Mode Phases as it causes some, if not all, users (including newly created users) to be unable to make new Open With associations for some weird reason)
+- Linking Sample folders to the user's Libraries-folders in Windows 8.1 and newer
 
 <h2>Reducing the form to a hidden form that runs briefly to do the remaining user changes and then quits</h2>
 
