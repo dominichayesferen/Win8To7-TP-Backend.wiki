@@ -4,4 +4,12 @@ full guide coming soon
 
 1. Prerequisites
 2. What are Supplementary Executables?
-3. Getting Started
+3. Choose a target folder and Registry key name
+4. Getting Started
+5. Registry Changes
+6. How files in the Transformation Pack and Setup Mode Phases work
+7. Setup Mode Phases
+8. Designing Setup Mode Phases screens
+9. Designing the Transformation Pack
+10. Finishing off your Transformation Pack
+11. Finishing off the Branding
