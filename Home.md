@@ -13,3 +13,4 @@ full guide coming soon
 9. Designing the Transformation Pack
 10. Finishing off your Transformation Pack
 11. Finishing off the Branding
+12. Testing your transformation pack
