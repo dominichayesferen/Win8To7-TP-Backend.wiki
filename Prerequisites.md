@@ -2,6 +2,7 @@ Before you begin, you'll need the following:
 
 - A copy of the Backend source code
 - Visual Basic 2010 (a newer Visual Studio might be possible to use, but you may lose out on .NET version options by doing so, and may also need to port various portions of the code to Visual Studio's newer syntax as the code could become broken on newer Visual Studio versions)
+- 7-Zip
 
  You can get Visual Basic 2010 Express from https://archive.org/details/vs-2010-express-1
 
