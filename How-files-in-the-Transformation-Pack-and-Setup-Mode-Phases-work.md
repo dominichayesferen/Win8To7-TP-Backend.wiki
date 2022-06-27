@@ -124,6 +124,10 @@ userlocation: (.7z only) Extracted to %WINDIR%\Win8To7\UserFileReplacements
 
 setupone: Dropped to %WINDIR%\System32\OldNewExplorer
 
+<h3>Target path/name</h3>
+
+In the case of setupfile, setuptool, and setupone, there is a final bit after a `:` - this is the file name the file will be dropped as having name-wise, filetype included. Note that in File Explorer, this will take the form of a `_` instead - this is just due to file path limitations - inside Visual Basic/Studio it bares the proper `:` instead.
+
 You can add or remove your own conditions to your transformation pack, and in the case of targeting other Windows versions you will NEED TO do so. You can find out how to in the next page of the Wiki.
 
 Please also note that some of these are omitted from Setup Mode Phases (e.g.: branding), as they are not used in Setup Mode Phases. You can safely omit any of them you add to Setup Mode Phases, in that same way, if you don't use them outside of Transformation Pack.
