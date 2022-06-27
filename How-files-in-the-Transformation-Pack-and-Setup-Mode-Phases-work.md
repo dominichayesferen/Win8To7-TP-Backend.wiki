@@ -6,6 +6,8 @@ You've probably seen a file like this when looking in the Resources of Transform
 
 In this case, it is the Glass8 installer for 8.0, configured to drop on all architectures, if Windows 8.0 is in use, no matter the configurations set during transformation, and is destined to be dropped into `%WINDIR%\Win8To7\SetupFiles`.
 
+These are resources with specific file name structures, which are explained below, of which are only ever used when determining whether and where to extract the resources to.
+
 <h1>How the file names work</h1>
 
 The filenames are specially crafted in the transformation pack to have conditions between them, so that only the appropriate files for your transformation configuration are ever dropped.
