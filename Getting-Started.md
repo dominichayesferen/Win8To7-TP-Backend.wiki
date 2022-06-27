@@ -2,41 +2,23 @@ Win8To7 Getting Started is a replica of the Getting Started page from Microsoft 
 
 Depending on your transformation pack's target look and feel, you can either:
 
-- Retexture Getting Started and compile it
+- Retexture Getting Started
 - Give Getting Started a facelift of your choosing
 - Remove Getting Started from your transformation pack entirely
 
 
-<h1>Retexture Getting Started and compile it</h1>
+<h1>Retexture Getting Started</h1>
 As mentioned before, Getting Started looks like... this when you compile it from this source code:
 
 ![image](https://user-images.githubusercontent.com/11057934/175788057-164d8dd3-27e7-4b2d-9399-52a550d085f5.png)
 
 However, if all you want to do is retexture it then you can simply close Visual Basic/Studio, and go into `Win8To7 Getting Started\Win8To7 Getting Started\Resources`, and from there replace all the images.
 
-Once done, open up the Win8To7 Getting Started solution and build for the following build configurations:
-
-- All CPUs
-- 64-bit
-
-The end-result can be found in `bin\Release`, and `bin\x64\Release` respectively.
-
-Scroll down for where to place the resulting EXEs.
-
 <h1>Give Getting Started a facelift of your choosing</h1>
 
 Now, there may be a need to change Getting Started's design slightly, if not fully. Fortunately, with the power of Visual Basic/Studio's Form Designer, you can do just that.
 
 For example, if you'd like to add Microsoft Windows Vista's Welcome Center header to it, you can do so. Literally anything is technically possible with this, so long as you know how to code in the added functionality to the Getting Started program.
-
-Once done, open up the Win8To7 Getting Started solution and build for the following build configurations:
-
-- All CPUs
-- 64-bit
-
-The end-result can be found in `bin\Release`, and `bin\x64\Release` respectively.
-
-Scroll down for where to place the resulting EXEs.
 
 <h1>Remove Getting Started from your transformation pack entirely</h1>
 
@@ -95,23 +77,3 @@ Afterwards, scroll up to Form1_Load, and change the code of it from `RefreshDWM(
 ![image](https://user-images.githubusercontent.com/11057934/175789668-1d708a5d-314c-4a66-9eaa-210a62d32f68.png)
 
 Finally, go into Solution Explorer and delete `DVDMakerGuide.vb` from the project.
-
-Once you've done that, build for the following build configurations:
-
-- All CPUs
-- 64-bit
-
-The end-result can be found in `bin\Release`, and `bin\x64\Release` respectively.
-
-Scroll down for where to place the resulting EXEs.
-
-<h1>Where to place the resulting EXEs</h1>
-
-Assuming you haven't removed Getting Started from the Transformation Pack, you now have two compiled EXE files in `bin\Release` and `bin\x64\Release`.
-
-Now you've got them, go into `Win8To7 Transformation Pack\Win8To7 Transformation Pack\Resources` and open the following files in 7-Zip, moving the following files into them, overwriting existing GettingStarted.exe files:
-
-- `bin\x64\Release\Win8To7 Getting Started.exe` into `amd64_all_all_location.7z`'s contained Windows\System32
-- `bin\Release\Win8To7 Getting Started.exe` into `i386_all_all_location.7z`'s contained Windows\System32
-
-Be sure to rename them to `GettingStarted.exe` first before adding the EXEs to the .7z files.
