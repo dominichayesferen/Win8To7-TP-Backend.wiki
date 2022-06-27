@@ -17,13 +17,17 @@ In order of left to right, and split with _s, these are what each part represent
 <h2>Architecture</h2>
 
 all: Dropped on all architectures
+
 amd64: Dropped only on 64-Bit installations
+
 i386: Dropped only on 32-Bit installations
 
 <h2>Build</h2>
 
 all: Dropped on both Windows 8.0 and 8.1 (in this Backend's code, it is determined by Windows NT Kernel Versions instead - 6.2 vs 6.3 respectively)
+
 9200: Dropped only on Windows 8.0, aka 6.2
+
 9600: Dropped only on Windows 8.1, aka 6.3
 
 <h2>Setting</h2>
