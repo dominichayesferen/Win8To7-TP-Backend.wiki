@@ -8,10 +8,11 @@ full guide coming soon
 4. Getting Started
 5. Registry Changes
 6. How files in the Transformation Pack and Setup Mode Phases work
-7. Setup Mode Phases
-8. Designing Setup Mode Phases screens
-9. Designing the Transformation Pack
+7. Adding or removing name types for Resources in the Transformation Pack and Setup Mode Phases
+8. Setup Mode Phases
+9. Designing Setup Mode Phases screens
+10. Designing the Transformation Pack
 11. Finishing off the Branding
 12. Building all the pieces of your Transformation Pack
 13. Assembling your Transformation Pack
-12. Finishing and testing your Transformation Pack
+14. Finishing and testing your Transformation Pack
