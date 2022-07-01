@@ -10,4 +10,30 @@ First, Setup Mode Phases, as this is the easier of the two to manage conditions 
 
 If you now see `ExtractEverything`, you're good to go. Our conditions management will only be in the expanses of that sub, for Setup Mode Phases.
 
+<h2>Adding conditions</h2>
+
+Adding a condition is easy. First, you want to decide what the condition's typing will be. By typing, I mean the categorising layed out earlier in the Wiki at https://github.com/dominichayesferen/Win8To7-TP-Backend/wiki/How-files-in-the-Transformation-Pack-and-Setup-Mode-Phases-work#how-the-file-names-work.
+
+Generally, `ExtractEverything` goes from the order of top of code (first category of conditions) to bottom of code (drop type).
+
+Anyway, with that said for Setup Mode Phases you'll want to clone the existing code for one of the other conditions, such as this:
+```
+If targetPath.StartsWith("DPRibbon_") And Not HKLMKey32.OpenSubKey("SOFTWARE\Win8To7").GetValue("Ribbon") = "win8" Then '  Skip DP Ribbon if not chosen
+    Continue For
+End If
+```
+
+...and change the StartsWith to be the ID you want your condition to have in Resources names, and GetValue("...") to be the way of checking the condition is satisfied (in our example it's something you choose in Transformation Pack, thus its value being set in the Registry is checked for).
+
+<h2>Removing conditions</h2>
+
+Removing conditions is really simple in Setup Mode Phases: You just find a condition you want to remove (or don't need to use in Setup Mode Phases), such as this example:
+```
+If targetPath.StartsWith("DPRibbon_") And Not HKLMKey32.OpenSubKey("SOFTWARE\Win8To7").GetValue("Ribbon") = "win8" Then '  Skip DP Ribbon if not chosen
+    Continue For
+End If
+```
+
+...and just delete those lines from the Sub. That's it, that undesired/unnecessary condition is now permanently gone from Setup Mode Phases, until you undo your changes.
+
 wip
