@@ -31,7 +31,7 @@ Without modifications, it looks like this in your transformation pack:
 
 ![image](https://user-images.githubusercontent.com/11057934/176963155-626aa694-ec66-4d4e-9c6d-0cefc60b913a.png)
 
-While this pack is designed to have an uninstaller that looks consistent with the installer, you don't need to follow suit with your own one - just note that it might look odd when jumping from the installer to the uninstaller by choosing an uninstall option in the installer, if they don't match. This, however, will be covered later in the Wiki.
+While the unmodified Transformation Pack Backend is designed to have an uninstaller that looks consistent with the installer, you don't need to follow suit with your transformation pack - just note that it might look odd when jumping from the installer to the uninstaller by choosing an uninstall option in the installer, if they don't match. This, however, will be covered later in the Wiki.
 
 <h1>Uninstalling the Transformation Pack</h1>
 
