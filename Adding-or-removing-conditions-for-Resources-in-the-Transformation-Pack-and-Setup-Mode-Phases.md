@@ -92,7 +92,7 @@ End If
 
 Finally, if any conditions you've added are determined in Setup Mode Phases by settings you pick in the Transformation Pack part of Setup, you will need to add Registry settings to the section of the code where the settings you pick in the installer are saved to Registry for Setup Mode Phases to use.
 
-Adding code to set the Registry values for your new Registry-controlled conditions to check being true to satisfy is easy enough: Just to go the code denoted with this comment: `Configure the Registry options`
+Adding code to set the Registry values for your new Registry-controlled conditions to check being true to satisfy is easy enough: Just to go the code denoted by a comment saying `Configure the Registry options`
 
 ![image](https://user-images.githubusercontent.com/11057934/176960668-ee43aa37-9573-4bb4-9ba5-fbefd72c3cb1.png)
 
