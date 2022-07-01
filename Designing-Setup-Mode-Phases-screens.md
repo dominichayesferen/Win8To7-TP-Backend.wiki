@@ -35,6 +35,8 @@ Additionally, be aware that there are other pages in this form, being accessible
 
 - Processing task: `PageTransform`
 
+Once done, make sure to bring `BackArea` to the front, too, to restore the back button. 
+
 <h1>Redesigning the restoration screen</h1>
 
 Redesigning the restoration screen is the exact same process as restoring the Transforming Windows screen, only this time with `RestorationForm.vb` instead of `Form1.vb`.
