@@ -1,6 +1,6 @@
 Adding and removing conditions for Resources to be able to use in your Transformation Pack is relatively simple. 
 
-**NOTE**: Some conditions present by default in Transformation Pack or Setup Mode Phases ARE NOT in the other of the two - this is because they aren't used in the respective part of the transformation pack, so there was no point bringing them over. We highly encourage you do the same with your added conditions to make maintaining code similarities between the two parts of your Transformation Pack that use this conditions system easier.
+**NOTE**: Some conditions present by default in Transformation Pack or Setup Mode Phases ARE NOT in the other of the two - this is because they aren't used in the respective part of the transformation pack, so there was no point bringing them over. We highly encourage you do the same with your added conditions to make maintaining code similarities, between the two parts of your Transformation Pack that use this conditions system, easier.
 
 <h1>Adding or removing conditions in Setup Mode Phases</h1>
 
