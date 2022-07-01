@@ -87,3 +87,15 @@ End If
 ```
 
 ...and just delete those lines from both sections of the code conditions are checked in. Do that to both sections of code conditions are checked in, and that undesired/unnecessary condition is now permanently gone from Transformation Pack, until you undo your changes.
+
+<h1>Registry-controlled conditions</h1>
+
+Finally, if any conditions you've added are determined in Setup Mode Phases by settings you pick in the Transformation Pack part of Setup, you will need to add Registry settings to the section of the code where the settings you pick in the installer are saved to Registry for Setup Mode Phases to use.
+
+Adding code to set the Registry values for your new Registry-controlled conditions to check being true to satisfy is easy enough: Just to go the code denoted with this comment: `Configure the Registry options`
+
+![image](https://user-images.githubusercontent.com/11057934/176960668-ee43aa37-9573-4bb4-9ba5-fbefd72c3cb1.png)
+
+...and add your own conditions setting wherever in that code you see fit for it to be. Make sure to use the format that the other settings-saving code uses to write your new settings, for transformation pack conditions to use, to Registry, and you should be good to go use them in Setup Mode Phases.
+
+Just make sure the value names of the Registry configs you add match with the value names your Setup Mode Phases conditions check for, case sensitive, otherwise those new conditions won't ever get satisfied in Setup Mode Phases.
