@@ -1,0 +1,1 @@
+todo: Talk about icons, manifests, changing icons on every form, changing window titles on every form, and more.
