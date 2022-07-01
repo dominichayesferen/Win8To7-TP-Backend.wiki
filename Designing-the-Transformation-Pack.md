@@ -4,21 +4,21 @@ Now you've opened Form1, you are now free to customise it to your heart's contem
 
 Additionally, be aware that there are other pages in this form, being accessible by bringing the following items to the front via selecting them in the Properties dropdown, right-clicking their white corner-square (or gripper if they have one), and selecting Bring To Front:
 
-Page 1 (only in pre-transformation): `Page1`
+* Page 1 (only in pre-transformation): `Page1`
 
-Options Page (only in post-transformation): `PageOptions`
+* Options Page (only in post-transformation): `PageOptions`
 
-Page 2 - Terms and Conditions: `Page2`
+* Page 2 - Terms and Conditions: `Page2`
 
-Page 3 - Branding and Ribbon: `Page3`
+* Page 3 - Branding and Ribbon: `Page3`
 
-Page 4 - Start Menu: `Page4`
+* Page 4 - Start Menu: `Page4`
 
-Page 5 - Glass and Window Colours: `Page5`
+* Page 5 - Glass and Window Colours: `Page5`
 
-Confirmation (and extra options) Page: `PageConfirm`
+* Confirmation (and extra options) Page: `PageConfirm`
 
-Preparing Transformation: `PageTransform`
+* Preparing Transformation: `PageTransform`
 
 Once done, make sure to bring `BackArea` to the front, too, to restore the back button.
 
