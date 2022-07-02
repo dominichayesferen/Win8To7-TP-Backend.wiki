@@ -37,3 +37,30 @@ Simply put, adding more .7z files is a relatively easy process:
 NOTE: Warnings may appear for some resources, due to the filename-incompatible resources names - you can safely ignore them.
 
 <h1>Adding or removing file changes</h1>
+
+Adding or removing file changes is easy - simply enter the `*_location.7z` that matches the condition set you want the added file drop to have (or the file drop you want to remove is in), and then go to where on the Windows Drive you'd like the file to drop to, and then:
+
+- To add a file drop, drag the file you want to be dropped in that location into the 7-Zip window, and confirm adding the file
+- To remove a file drop, select the file you want to remove, and press the DELETE key in the 7-Zip window to delete the file
+
+**NOTE**: Some locations have specific names that get translated during files dropping - these folders are listed at the bottom of this page, though you can add your own auto-translated directories too if you add code to translate your new folders in `DoTheJob()` in `Form1.vb` of Transformation Pack.
+
+<h1>Adding or removing file patches</h1>
+
+Adding or removing file patches is the same - just follow the above section, but use a `*_res.7z` instead of a `*_location.7z` file, and add or remove .res files, instead of actual files.
+
+Otherwise, they also follow the same folder name auto-translations as regular file changes do.
+
+<h1>Auto-translating folder names</h1>
+
+Finally, here are the currently supported folder names that, if named in the root of the .7z file, are automatically translated to different paths during dropping of files/patches:
+
+- `STARTISBACK`: The Program Files folder for StartIsBack and StartIsBack+ (changes depending on architecture)
+
+- `OPENSHELL`: The Program Files folder for Open-Shell
+
+- `MEDIACENTER`: The folder Windows Media Center resides in (changes depending on how Windows Media Center was installed)
+
+- `SIDEBAR`: The folder Windows Sidebar resides in
+
+To add more, find the code denoted by the comment `Replace percentage paths with their actual paths`, and add your path-translating there.
