@@ -15,7 +15,7 @@ If you don't already have these finalised, now would be a good time to do so bef
 
 If you're using Getting Started in your pack, this is a good opportunity to change the icons it uses to fit in your transformation pack.
 
-First, go into `Win8To7 Getting Started\Win8To7 Getting Started` and replace Main.ico with your icon.
+First, go into `Win8To7 Getting Started\Win8To7 Getting Started` and replace `Main.ico` with your icon.
 
 Second, go up a directory, and open the `Win8To7 Getting Started` SLN file.
 
@@ -46,3 +46,63 @@ Then, go into `Form1.vb [Design]` and double-click the titlebar to edit the code
 Finally, save your changes and close Visual Basic/Studio, and then go into `Win8To7 Getting Started\Win8To7 Getting Started\Resources` and replace `gsicon.png` with a 16x16 PNG file conversion of `Main.ico` (you can use a program like RealWorld Icon Editor to convert your ICO file to the necessary PNG).
 
 <h1>Registry Changes</h1>
+
+First, go into `Win8To7 Registry Changes\Win8To7 Registry Changes` and replace `IconGroup1000.ico` with your icon.
+
+Second, go up a directory, and open the `Win8To7 Registry Changes` SLN file.
+
+From here, open `Module1.vb` with the Solution Explorer. Now go into the `Project` menu, and select `Win8To7 Registry Changes properties...`
+
+From here, ensure the icon for your program is set to the icon you selected.
+
+![image](https://user-images.githubusercontent.com/11057934/177008160-8eab2c1a-a928-4b13-87da-5943251a1f23.png)
+
+While you're here, change `Assembly name` and `Root namespace` to what you want them to be called if you'd like.
+
+Irregardless, then go into `Assembly Information`.
+
+From here, change the fields to suit your branding, on the term that you make it distinctly identify itself as your Registry Changes to make it easy to identify the compiled executables from this when assembling your transformation pack later in the Wiki.
+
+Note that Assembly and File Versions are regarding the version of your transformation pack. If you want to pull in changes made to this repository over time, into your transformation pack, it's easier to just not change the versions currently set.
+
+Finally, save your changes and close Visual Basic/Studio.
+
+Note: There's no need to edit the code, as the locations for Registry Backups, etc. are all determined by Setup Mode Phases, NOT Registry Changes. Speaking of...
+
+<h1>Setup Mode Phases</h1>
+
+Setup Mode Phases is where the icon changing part of this process gets most tedious (since there's so many windows to change the icons of). First, go into `Win8To7 Setup Mode Phases\Win8To7 Setup Mode Phases` and replace `IconGroup1000.ico` with your icon.
+
+Second, go up a directory, and open the `Win8To7 Setup Mode Phases` SLN file.
+
+From here, open `Configs.vb`, `Credits.vb`, `ErrorScreen.vb`, `Form1.vb`, `Functions.vb`, `PrepForm.vb`, `RegistryTweaks.vb`, `RemovalBG.vb`, `RemovalForm.vb`, `RestorationForm.vb` and `UninstallForm.vb` with the Solution Explorer. Now go into the `Project` menu, and select `Win8To7 Setup Mode Phases properties...`
+
+From here, ensure the icon for your program is set to the icon you selected.
+
+![image](https://user-images.githubusercontent.com/11057934/177008854-c02a99a5-b4a0-41ff-a9ed-030d8ce71b0e.png)
+
+While you're here, change `Assembly name` and `Root namespace` to what you want them to be called if you'd like.
+
+Irregardless, then go into `Assembly Information`.
+
+From here, change the fields to suit your branding.
+
+![image](https://user-images.githubusercontent.com/11057934/177008870-4cf28832-781a-43a0-81db-cf051f611b24.png)
+
+Note that Assembly and File Versions are regarding the version of your transformation pack. If you want to pull in changes made to this repository over time, into your transformation pack, it's easier to just not change the versions currently set.
+
+Once you've made these changes, press OK and then Save All. You can now close the `Win8To7 Setup Mode Phases` tab. From here on, go through each `... [Design]` tab, including the hidden ones, and doing the following:
+
+1. Click the window preview
+2. Right-click
+3. Select `Select ...Form` (according to the tab's name)
+4. Go into Properties and find a value called `Icon`
+5. Change that value to your project's `IconGroup1000.ico` file again
+6. Click the empty white space around the window preview, and press ENTER to enter code view
+7. Close the `... [Design]` tab you were in
+
+Do not close the non-Design tabs, though, as we need all of the tabs to be open for the next step.
+
+Now, press CTRL+H on your keyboard and replace `Win8To7` with your internal transformation pack name, choosing to replace in `All Open Documents`, and pressing `Replace All`.
+
+Finally, save your changes and close Visual Basic/Studio.
