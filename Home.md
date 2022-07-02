@@ -13,6 +13,8 @@ full guide coming soon
 9. Designing Setup Mode Phases screens
 10. Designing the Transformation Pack
 11. Finishing off the Branding
-12. Building all the pieces of your Transformation Pack
-13. Assembling your Transformation Pack
-14. Finishing and testing your Transformation Pack
+12. Adding or removing patches and file changes to your Transformation Pack
+13. Adding or removing software installs to your Transformation Pack
+14. Building all the pieces of your Transformation Pack
+15. Assembling your Transformation Pack
+16. Finishing and testing your Transformation Pack
