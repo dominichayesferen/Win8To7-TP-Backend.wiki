@@ -75,7 +75,7 @@ Setup Mode Phases is where the icon changing part of this process gets most tedi
 
 Second, go up a directory, and open the `Win8To7 Setup Mode Phases` SLN file.
 
-From here, open `Configs.vb`, `Credits.vb`, `ErrorScreen.vb`, `Form1.vb`, `Functions.vb`, `PrepForm.vb`, `RegistryTweaks.vb`, `RemovalBG.vb`, `RemovalForm.vb`, `RestorationForm.vb` and `UninstallForm.vb` with the Solution Explorer. Now go into the `Project` menu, and select `Win8To7 Setup Mode Phases properties...`
+From here, open `Configs.vb`, `Credits.vb`, `ErrorScreen.vb`, `Form1.vb`, `Functions.vb`, `PrepForm.vb`, `RegistryTweaks.vb`, `RemovalBG.vb`, `RemovalForm.vb`, `RestorationForm.vb`, and `UninstallForm.vb` with the Solution Explorer. Now go into the `Project` menu, and select `Win8To7 Setup Mode Phases properties...`
 
 From here, ensure the icon for your program is set to the icon you selected.
 
@@ -92,6 +92,44 @@ From here, change the fields to suit your branding.
 Note that Assembly and File Versions are regarding the version of your transformation pack. If you want to pull in changes made to this repository over time, into your transformation pack, it's easier to just not change the versions currently set.
 
 Once you've made these changes, press OK and then Save All. You can now close the `Win8To7 Setup Mode Phases` tab. From here on, go through each `... [Design]` tab, including the hidden ones, and doing the following:
+
+1. Click the window preview
+2. Right-click
+3. Select `Select ...Form` (according to the tab's name)
+4. Go into Properties and find a value called `Icon`
+5. Change that value to your project's `IconGroup1000.ico` file again
+6. Click the empty white space around the window preview, and press ENTER to enter code view
+7. Close the `... [Design]` tab you were in
+
+Do not close the non-Design tabs, though, as we need all of the tabs to be open for the next step.
+
+Now, press CTRL+H on your keyboard and replace `Win8To7` with your internal transformation pack name, choosing to replace in `All Open Documents`, and pressing `Replace All`.
+
+Finally, save your changes and close Visual Basic/Studio.
+
+<h1>Transformation Pack</h1>
+
+Finally, Transformation Pack is left to change the branding for. First, go into `Win8To7 Transformation Pack\Win8To7 Transformation Pack` and replace `IconGroup1000.ico` with your icon.
+
+Second, go up a directory, and open the `Win8To7 Transformation Pack` SLN file.
+
+From here, open `Credits.vb`, `Form1.vb`, and `PrepForm.vb` with the Solution Explorer. Now go into the `Project` menu, and select `Win8To7 Transformation Pack properties...`
+
+From here, ensure the icon for your program is set to the icon you selected.
+
+![image](https://user-images.githubusercontent.com/11057934/177008854-c02a99a5-b4a0-41ff-a9ed-030d8ce71b0e.png)
+
+While you're here, change `Assembly name` and `Root namespace` to what you want them to be called if you'd like.
+
+Irregardless, then go into `Assembly Information`.
+
+From here, change the fields to suit your branding.
+
+![image](https://user-images.githubusercontent.com/11057934/177008870-4cf28832-781a-43a0-81db-cf051f611b24.png)
+
+Note that Assembly and File Versions are regarding the version of your transformation pack. If you want to pull in changes made to this repository over time, into your transformation pack, it's easier to just not change the versions currently set.
+
+Once you've made these changes, press OK and then Save All. You can now close the `Win8To7 Transformation Pack` tab. From here on, go through each `... [Design]` tab, including the hidden ones, and doing the following:
 
 1. Click the window preview
 2. Right-click
