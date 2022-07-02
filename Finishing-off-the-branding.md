@@ -98,8 +98,9 @@ Once you've made these changes, press OK and then Save All. You can now close th
 3. Select `Select ...Form` (according to the tab's name)
 4. Go into Properties and find a value called `Icon`
 5. Change that value to your project's `IconGroup1000.ico` file again
-6. Click the empty white space around the window preview, and press ENTER to enter code view
-7. Close the `... [Design]` tab you were in
+6. Change the `Text` value to use your human-readable name instead of the default human-readable name
+7. Click the empty white space around the window preview, and press ENTER to enter code view
+8. Close the `... [Design]` tab you were in
 
 Do not close the non-Design tabs, though, as we need all of the tabs to be open for the next step.
 
@@ -136,8 +137,9 @@ Once you've made these changes, press OK and then Save All. You can now close th
 3. Select `Select ...Form` (according to the tab's name)
 4. Go into Properties and find a value called `Icon`
 5. Change that value to your project's `IconGroup1000.ico` file again
-6. Click the empty white space around the window preview, and press ENTER to enter code view
-7. Close the `... [Design]` tab you were in
+6. Change the `Text` value to use your human-readable name instead of the default human-readable name
+7. Click the empty white space around the window preview, and press ENTER to enter code view
+8. Close the `... [Design]` tab you were in
 
 Do not close the non-Design tabs, though, as we need all of the tabs to be open for the next step.
 
