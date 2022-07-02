@@ -41,4 +41,8 @@ From there, click the window preview's titlebar once, then go into Properties an
 
 Now go into `DVDMakerGuide.vb [Design]` and repeat the `Form1` steps.
 
+Then, go into `Form1.vb [Design]` and double-click the titlebar to edit the code for `Form1.vb`, followed by pressing CTRL+H on your keyboard and replacing `Win8To7` with your internal transformation pack name, choosing to replace in the `Current Document`, and pressing `Replace All`.
+
 Finally, save your changes and close Visual Basic/Studio, and then go into `Win8To7 Getting Started\Win8To7 Getting Started\Resources` and replace `gsicon.png` with a 16x16 PNG file conversion of `Main.ico` (you can use a program like RealWorld Icon Editor to convert your ICO file to the necessary PNG).
+
+<h1>Registry Changes</h1>
