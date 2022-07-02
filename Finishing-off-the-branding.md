@@ -1,5 +1,3 @@
-todo: Talk about icons, manifests, changing icons on every form, changing window titles on every form, and more.
-
 Once you've made it this far in working on your transformation pack, now is a good time to work on the branding in your transformation pack.
 
 Note that you'll need to already have:
