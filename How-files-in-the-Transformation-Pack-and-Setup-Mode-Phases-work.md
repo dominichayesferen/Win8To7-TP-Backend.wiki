@@ -16,6 +16,8 @@ In order of left to right, and split with _s, these are what each part represent
 
 <h2>Architecture</h2>
 
+int: Internal resource - ignored irregardless as it's not meant for dropping but rather only meant for usage inside the application
+
 all: Dropped on all architectures
 
 amd64: Dropped only on 64-Bit installations
