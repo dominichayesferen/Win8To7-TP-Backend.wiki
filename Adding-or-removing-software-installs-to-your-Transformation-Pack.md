@@ -43,6 +43,7 @@ From here, if you added a program, copy one of the prior program uninstalls, pre
 If you removed a program, find its code in this section of the code and delete it.
 
 <h1>Step 6 - Cleaning up the program's remaining contents after uninstallation by your transformation pack</h1>
+
 For this part, open `RestorationForm.vb` with the Solution Explorer again, and go to the code denoted by the comment `DELETE FILES AND PROGRAM-LEFTOVERS`.
 
 From here, add `programdirstodelete.Add(...)` lines respective to where your added installer installs to, to allow your transformation pack to clean up after the program's uninstaller.
