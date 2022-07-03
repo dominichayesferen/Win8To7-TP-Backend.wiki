@@ -35,4 +35,4 @@ Once you're done editing `Credits.vb`, save all your changes, close both the `Cr
 
 <h1>Editing the Terms and Conditions</h1>
 
-Finally, you should also edit the Terms and Conditions so that they are fully applicable to your project and the software you provide in your Transformation Pack. Just maybe add a line still about the Win8To7 Transformation Backend Project, like Windows 8 to Windows 7 Transformation Pack did in their Terms and Conditions.
+Finally, you should also edit the Terms and Conditions in `Form1.vb` so that they are fully applicable to your project and the software you provide in your Transformation Pack. Just maybe add a line still about the Win8To7 Transformation Backend Project, like Windows 8 to Windows 7 Transformation Pack did in their Terms and Conditions.
