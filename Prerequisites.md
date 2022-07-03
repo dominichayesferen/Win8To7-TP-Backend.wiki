@@ -15,5 +15,5 @@ After you've completed this guide, you should end up with a complete transformat
 
 <h1>Tips</h1>
 
-- Read every `Backend NOTE` - you can find these by pressing CTRL+F on your keyboard to open find, while in Visual Studio/Basic, and then choosing to find `Backend NOTE`, looking in the `Entire Solution` (repeat this for Getting Started, Registry Changes, Setup Mode Phases and Transformation Pack)
-- When the Wiki tells you to go to code denoted by a comment, use CTRL+F to find `'(comment goes here)`, looking in `Current Document`
+- Read every `Backend NOTE` - you can find these by pressing CTRL+F on your keyboard to open Find, while in Visual Studio/Basic, and then choosing to find `Backend NOTE`, looking in the `Entire Solution` (repeat this for Getting Started, Registry Changes, Setup Mode Phases and Transformation Pack)
+- When the Wiki tells you to go to code denoted by a comment, use Find (CTRL+F) to find `'(comment goes here)`, looking in `Current Document` and pressing `Find`
