@@ -92,8 +92,23 @@ Now go into `Build` and select `Build Win8To7 Setup Mode Phases`, ensuring it en
 You're nearly done. Before you can compile Transformation Pack, you need to add the built Setup Mode Phases executable to its Resources folder. To do this:
 
 1. Go to `Win8To7 Transformation Pack\Win8To7 Transformation Pack\bin\Release` in File Explorer
+
 2. Rename the non-vshost executable file, with your chosen icon on it, to `all_all_all_setuptool_setup.exe` (the `.exe` at the end of the file name needs to be there so that, with file-types visible, it ends with `.exe.exe`)
+
 3. Move the newly renamed executable file to `Win8To7 Transformation Pack\Win8To7 Transformation Pack\Resources`, overwriting the old file when prompted
+
+(if you've completely removed Getting Started from your Transformation Pack, skip to the next section)
+
+4. Go to `Win8To7 Getting Started\Win8To7 Getting Started\bin\x64\Release` in File Explorer
+5. Rename the non-vshost executable file, with your chosen icon on it, to `GettingStarted`
+6. In a new File Explorer window, go to `Win8To7 Getting Started\Win8To7 Getting Started\bin\Release` in File Explorer
+7. Rename the non-vshost executable file, with your chosen icon on it, to `GettingStarted`
+8. Go to `Win8To7 Transformation Pack\Win8To7 Transformation Pack\Resources\amd64_all_all_location.7z` in 7-Zip
+9. From there, go to `Windows\System32` inside the 7z file
+10. Drag `GettingStarted` from your `Win8To7 Getting Started\Win8To7 Getting Started\bin\x64\Release` File Explorer window into 7-Zip, and confirm adding the file to your archive in 7-Zip
+11. Leave `amd64_all_all_location.7z` in 7-Zip, and then enter `i386_all_all_location.7z` in 7-Zip
+12. From there, go to `Windows\System32` inside the 7z file
+13. Drag `GettingStarted` from your `Win8To7 Getting Started\Win8To7 Getting Started\bin\Release` File Explorer window into 7-Zip, and confirm adding the file to your archive in 7-Zip
 
 <h1>Building your Transformation Pack</h1>
 
