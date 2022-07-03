@@ -32,7 +32,7 @@ If you removed a program, find its code in this section of the code and delete i
 
 Afterwards, don't forget to change the `ChangeProgress` lines to have balanced progression between each installer again.
 
-<h1>Step 5 - Uninstalling the program during restoration
+<h1>Step 5 - Uninstalling the program during restoration</h1>
 
 For this part, open `RestorationForm.vb` with the Solution Explorer, and then press ENTER on your keyboard to enter code view. From here, you want to go to code denoted by the comment `Uninstall programs that're installed`.
 
