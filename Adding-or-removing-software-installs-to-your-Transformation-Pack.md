@@ -26,10 +26,29 @@ From here, if you added a program, copy one of the prior program installs, prefe
 
 Remember that the program must have a means of **silently installing** (and the code to launch the installer MUST turn silent mode on in it), unless you plan to figure out coding in installer automation yourself, as the user won't be able to interact with installers themselves during any of the transformation/updating/restoration/removal stages.
 
+**NOTE**: Every program's Uninstall entry is given the `SystemComponent` setting to hide them from Programs and Features. To add your own value, first install the program, then find its ID via Registry Editor's Find function, by searching for its listing name in Programs and Features while in `HKCU\Software\Microsoft\Windows\CurrentVersion\Uninstall`, `HKCU\Software\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall`, `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall`, or `HKLM\SOFTWARE\Wow6432Node\Microsoft\Windows\CurrentVersion\Uninstall`, and then change the ID it sets `SystemComponent` for in your code to that ID you found via Registry Editor's Find.
+
 If you removed a program, find its code in this section of the code and delete it.
 
 Afterwards, don't forget to change the `ChangeProgress` lines to have balanced progression between each installer again.
 
 <h1>Step 5 - Uninstalling the program during restoration
 
-tbd.
+For this part, open `RestorationForm.vb` with the Solution Explorer, and then press ENTER on your keyboard to enter code view. From here, you want to go to code denoted by the comment `Uninstall programs that're installed`.
+
+From here, if you added a program, copy one of the prior program uninstalls, preferably matching the filetype of the setup executable you added, to the bottom of the set of installations (or inside `If forCustomise = False Then` if you don't want the program to be uninstalled during transformation pack updates) currently present, and adjust it to your newly added setup executable's needs.
+
+**NOTE**: Make sure to make the code delete the key you set to hide the program from Programs and Features before making it run the uninstaller.
+
+If you removed a program, find its code in this section of the code and delete it.
+
+<h1>Step 6 - Cleaning up the program's remaining contents after uninstallation by your transformation pack</h1>
+For this part, open `RestorationForm.vb` with the Solution Explorer again, and go to the code denoted by the comment `DELETE FILES AND PROGRAM-LEFTOVERS`.
+
+From here, add `programdirstodelete.Add(...)` lines respective to where your added installer installs to, to allow your transformation pack to clean up after the program's uninstaller.
+
+If you removed a program, delete its directories from the directories to clean up there.
+
+Finally, open `Form1.vb` with the Solution Explorer, and then press ENTER on your keyboard to enter code view. From here you want to go to the code denoted by the comment `DELETE FILES AND PROGRAM-LEFTOVERS FROM OLD TRANSFORMATION PACK VERSION`.
+
+From here, add those same directories to the loop two lines below if you added `programdirstodelete.Add(...)` lines earlier, otherwise remove those same directories from the loop two lines below if you removed a program.
